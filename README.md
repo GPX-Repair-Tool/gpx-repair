@@ -100,8 +100,6 @@ Documentation
 
 Full documentation and troubleshooting guides:
 
-https://yourdomain.com/gpx-repair-tool/
-
 Report a Bug
 
 If you discover a problem, open a GitHub Issue.
@@ -155,9 +153,3 @@ GPX Converter
 License
 
 This project is licensed under the MIT License.
-
-Official Website
-
-GPX Repair Tool
-
-https://yourdomain.com/gpx-repair-tool/
